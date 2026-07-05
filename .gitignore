@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+data/registrations.json
+data/registrations.tmp
+data/registrations.corrupt.json
+data/cards/
+.venv/
+venv/
